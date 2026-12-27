@@ -1,0 +1,166 @@
+{
+ "version": 1,
+ "author": "ABINESH S",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "id": "uno",
+   "type": "wokwi-arduino-uno",
+   "top": 200,
+   "left": 200,
+   "attrs": {}
+  },
+  {
+   "id": "sr",
+   "type": "wokwi-hc-sr04",
+   "top": 0,
+   "left": 0,
+   "attrs": {}
+  },
+  {
+   "id": "lcd",
+   "type": "wokwi-lcd1602",
+   "top": 0,
+   "left": 300,
+   "attrs": {
+    "pins": "i2c"
+   }
+  },
+  {
+   "id": "relay",
+   "type": "wokwi-relay-module",
+   "top": 220,
+   "left": 540,
+   "attrs": {}
+  },
+  {
+   "id": "bz",
+   "type": "wokwi-buzzer",
+   "top": 420,
+   "left": 200,
+   "attrs": {}
+  },
+  {
+   "id": "r",
+   "type": "wokwi-resistor",
+   "top": 340,
+   "left": 540,
+   "attrs": {
+    "value": "220"
+   }
+  },
+  {
+   "id": "led",
+   "type": "wokwi-led",
+   "top": 400,
+   "left": 620,
+   "attrs": {
+    "color": "blue"
+   }
+  }
+ ],
+ "connections": [
+  [
+   "sr:VCC",
+   "uno:5V",
+   "red",
+   []
+  ],
+  [
+   "sr:GND",
+   "uno:GND.2",
+   "black",
+   []
+  ],
+  [
+   "sr:TRIG",
+   "uno:9",
+   "green",
+   []
+  ],
+  [
+   "sr:ECHO",
+   "uno:10",
+   "orange",
+   []
+  ],
+  [
+   "relay:VCC",
+   "uno:5V",
+   "red",
+   []
+  ],
+  [
+   "relay:GND",
+   "uno:GND.2",
+   "black",
+   []
+  ],
+  [
+   "relay:IN",
+   "uno:7",
+   "yellow",
+   []
+  ],
+  [
+   "relay:COM",
+   "uno:5V",
+   "red",
+   []
+  ],
+  [
+   "relay:NO",
+   "r:1",
+   "blue",
+   []
+  ],
+  [
+   "r:2",
+   "led:A",
+   "blue",
+   []
+  ],
+  [
+   "led:C",
+   "uno:GND.1",
+   "black",
+   []
+  ],
+  [
+   "bz:2",
+   "uno:8",
+   "purple",
+   []
+  ],
+  [
+   "bz:1",
+   "uno:GND.3",
+   "black",
+   []
+  ],
+  [
+   "lcd:VCC",
+   "uno:5V",
+   "red",
+   []
+  ],
+  [
+   "lcd:GND",
+   "uno:GND.1",
+   "black",
+   []
+  ],
+  [
+   "lcd:SDA",
+   "uno:A4",
+   "green",
+   []
+  ],
+  [
+   "lcd:SCL",
+   "uno:A5",
+   "orange",
+   []
+  ]
+ ]
+}
